@@ -14,3 +14,7 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplic
 Step1:
 Created a textview for heading, image button to speak and another textview to display the converted text
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplication/app/src/main/res/layout/activity_main.xml
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/destination/1.jpeg)
+
+Step2:
+Wrote some code to convert speech to text using intent
