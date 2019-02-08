@@ -11,3 +11,4 @@ https://github.com/Amulya0506/Mobile/blob/master/ICP1/source/app/src/main/java/c
 
 Step4: Wrote some code to display hello world after redirecting the page in content-home.xml
 https://github.com/Amulya0506/Mobile/blob/master/ICP1/source/app/src/main/res/layout/content_home.xml
+![](https://github.com/Amulya0506/Mobile/blob/master/ICP1/documentation/Screenshot%20(57).png)
