@@ -1,0 +1,7 @@
+                                         Lab Assignment-3
+                                           Text to Speech
+Step1: Created a line to type text using edit text and a button to convert that text to speech
+
+Step2: To convert text to speech, first we have to set one language in which we want to give our input. Here language was set to English using set language(locale.uk)
+
+Step3: Using button onclick listener, wrote some code to convert text to speech when a button is clicked
