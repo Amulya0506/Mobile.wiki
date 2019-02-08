@@ -7,3 +7,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplic
 Step2: To convert text to speech, first we have to set one language in which we want to give our input. Here language was set to English using set language(locale.uk)
 
 Step3: Using button onclick listener, wrote some code to convert text to speech when a button is clicked
+https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplicationLastOne/app/src/main/java/com/example/amulya/myapplicationlastone/MainActivity.java
