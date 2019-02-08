@@ -21,3 +21,8 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDete
 Step2:
 Wrote some code to detect face from live in face detect activity.java and to detect face from the gallery image in photo detect activity.java
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDetect/FaceDetectCamera-master/app/src/main/java/m/tri/facedetectcamera/activity/FaceDetectGrayActivity.java
+https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDetect/FaceDetectCamera-master/app/src/main/java/m/tri/facedetectcamera/activity/PhotoDetectActivity.java
+
+Step3:
+Wrote some logic to display detected frames per second, smile probability and eye distance
+
