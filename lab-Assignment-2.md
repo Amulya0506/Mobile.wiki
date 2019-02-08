@@ -16,3 +16,7 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/StepCoun
 Step1:
 Created three buttons for choosing the image 
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDetect/FaceDetectCamera-master/app/src/main/res/layout/activity_main.xml
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-211417.png)
+
+Step2:
+Wrote some code to detect face from live in face detect activity.java and to detect face from the gallery image in photo detect activity.java
