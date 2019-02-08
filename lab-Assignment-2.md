@@ -10,3 +10,8 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/StepCoun
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-212007.png)
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-212029.png)
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-212043.png)
+
+                                              Task-2
+                                           FACE DETECT
+Step1:
+Created three buttons for choosing the image 
