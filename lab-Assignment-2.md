@@ -15,3 +15,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/StepCoun
                                            FACE DETECT
 Step1:
 Created three buttons for choosing the image 
+https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDetect/FaceDetectCamera-master/app/src/main/res/layout/activity_main.xml
