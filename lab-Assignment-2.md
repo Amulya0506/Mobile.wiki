@@ -25,4 +25,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/FaceDete
 
 Step3:
 Wrote some logic to display detected frames per second, smile probability and eye distance
-
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-211520.png)
