@@ -1,0 +1,9 @@
+                                           ICP1
+Step1: Created textarea for email, password and a button for login using linear layout in content_main.xml
+
+Step2: Wrote some code for on click in content-main.xml
+
+Step3: Wrote some code for redirecting the page in MainActivity.java
+
+Step4: Wrote some code to display hello world after redirecting the page in content-home.xml
+
