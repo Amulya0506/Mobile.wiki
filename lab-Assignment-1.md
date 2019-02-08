@@ -24,6 +24,7 @@ Step5: Logged in with my Gmail credentials (i)Add Account
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(70).png)
 
 (iii)password 
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(71).png)
 
 (iv)next
 
