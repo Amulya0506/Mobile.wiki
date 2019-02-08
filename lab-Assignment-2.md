@@ -8,3 +8,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/StepCoun
 Step2: Wrote some code for counting the steps in main activity.java following the TODO instructions
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/source/StepCounter/app/src/main/java/com/example/android/karthik/stepcounter/MainActivity.java
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-212007.png)
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment2/documentation/Screenshot_20180425-212029.png)
