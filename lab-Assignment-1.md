@@ -18,6 +18,7 @@ Step4: When we click on sign in button it will redirect to the corresponding bel
 
                                                   Social login
 Step5: Logged in with my Gmail credentials (i)Add Account
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(67).png)
 
 (ii)Gmail
 (iii)password 
