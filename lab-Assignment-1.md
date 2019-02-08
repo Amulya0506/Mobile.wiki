@@ -15,3 +15,13 @@ Step3: Logged in with my credentials
 
 Step4: When we click on sign in button it will redirect to the corresponding below page 
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(66).png)
+
+                                                  Social login
+Step5: Logged in with my Gmail credentials (i)Add Account
+
+(ii)Gmail
+(iii)password 
+(iv)next
+
+Step6: Logged in with my Facebook credentials 
+
