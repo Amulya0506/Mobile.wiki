@@ -18,3 +18,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplic
 
 Step2:
 Wrote some code to convert speech to text using intent
+https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplication/app/src/main/java/com/example/amulya/myapplicationo/MainActivity.java
