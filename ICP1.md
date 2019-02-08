@@ -1,5 +1,6 @@
                                            ICP1
 Step1: Created textarea for email, password and a button for login using linear layout in content_main.xml
+https://github.com/Amulya0506/Mobile/blob/master/ICP1/source/app/src/main/res/layout/content_main.xml
 
 Step2: Wrote some code for on click in content-main.xml
 
