@@ -38,6 +38,6 @@ Step7:
 (i)click on forgot password
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/source/LoginOAth/LoginApp/app/src/main/res/layout/forgotpassword_fragment.xml
 https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/source/LoginOAth/LoginApp/app/src/main/java/com/project/ase/loginapp/lostpassword.java
-
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(78).png)
 
 (ii)an email is sent when a button is clicked
