@@ -14,3 +14,4 @@ Step3: Logged in with my credentials
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(64).png)
 
 Step4: When we click on sign in button it will redirect to the corresponding below page 
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(66).png)
