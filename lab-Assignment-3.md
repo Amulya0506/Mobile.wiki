@@ -1,6 +1,7 @@
                                          Lab Assignment-3
                                            Text to Speech
 Step1: Created a line to type text using edit text and a button to convert that text to speech
+https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment3/source/MyApplicationLastOne/app/src/main/res/layout/activity_main.xml
 
 Step2: To convert text to speech, first we have to set one language in which we want to give our input. Here language was set to English using set language(locale.uk)
 
