@@ -41,3 +41,4 @@ https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/source/LoginOAt
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(78).png)
 
 (ii)an email is sent when a button is clicked
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(76).png)
