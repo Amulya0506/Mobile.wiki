@@ -28,6 +28,7 @@ Step5: Logged in with my Gmail credentials (i)Add Account
 
 (iv)next
 ![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(72).png)
+![](https://github.com/Amulya0506/Mobile/blob/master/Lab_assignment1/documentation/Screenshot%20(74).png)
 
 Step6: Logged in with my Facebook credentials 
 
